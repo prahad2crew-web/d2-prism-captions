@@ -1,0 +1,205 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.26,
+  "text": " \u0b95\u0bc7\u0bb3\u0bc1\u0b99\u0bcd\u0b95. \u0b8f\u0ba9\u0bcd \u0b85\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0ba8\u0b9f\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bc1? \u0baa\u0bca\u0ba4\u0bc1\u0bb5\u0bbe\u0ba9\u0bcd \u0ba8\u0bbe\u0bb2\u0bcd \u0b95\u0bbe\u0bb0\u0ba3\u0bae\u0bcd.",
+  "words": [
+   [
+    0.0,
+    0.32,
+    " \u0b95\u0bc7\u0bb3\u0bc1\u0b99\u0bcd\u0b95.",
+    0.82
+   ],
+   [
+    0.34,
+    0.82,
+    " \u0b8f\u0ba9\u0bcd",
+    0.94
+   ],
+   [
+    0.82,
+    1.02,
+    " \u0b85\u0baa\u0bcd\u0baa\u0b9f\u0bbf",
+    0.86
+   ],
+   [
+    1.02,
+    1.42,
+    " \u0ba8\u0b9f\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bc1?",
+    0.94
+   ],
+   [
+    1.8,
+    2.44,
+    " \u0baa\u0bca\u0ba4\u0bc1\u0bb5\u0bbe\u0ba9\u0bcd",
+    0.84
+   ],
+   [
+    2.44,
+    2.72,
+    " \u0ba8\u0bbe\u0bb2\u0bcd",
+    0.73
+   ],
+   [
+    2.72,
+    3.26,
+    " \u0b95\u0bbe\u0bb0\u0ba3\u0bae\u0bcd.",
+    0.87
+   ]
+  ]
+ },
+ {
+  "start": 3.26,
+  "end": 7.18,
+  "text": " Heat stroke, HOCM, dehydration, rhabdomyolysis. So, physical",
+  "words": [
+   [
+    3.26,
+    3.58,
+    " Heat",
+    0.2
+   ],
+   [
+    3.58,
+    3.9,
+    " stroke,",
+    0.84
+   ],
+   [
+    4.08,
+    4.82,
+    " HOCM,",
+    0.95
+   ],
+   [
+    4.84,
+    5.52,
+    " dehydration,",
+    0.94
+   ],
+   [
+    5.68,
+    6.5,
+    " rhabdomyolysis.",
+    0.87
+   ],
+   [
+    6.68,
+    6.86,
+    " So,",
+    0.9
+   ],
+   [
+    6.92,
+    7.18,
+    " physical",
+    0.98
+   ]
+  ]
+ },
+ {
+  "start": 7.18,
+  "end": 9.88,
+  "text": " test\u0b95\u0bcd\u0b95\u0bc1 prepare \u0baa\u0ba3\u0bcd\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0b99\u0bcd\u0b95\u0ba9\u0bcd\u0ba9\u0bbe, bail\u0bb2\u0bcd \u0b95\u0bca\u0b9e\u0bcd\u0b9a\u0bae\u0bcd \u0b95\u0bca\u0b9e\u0bcd\u0b9a\u0bae\u0bbe",
+  "words": [
+   [
+    7.18,
+    7.66,
+    " test\u0b95\u0bcd\u0b95\u0bc1",
+    0.9
+   ],
+   [
+    7.66,
+    7.78,
+    " prepare",
+    0.76
+   ],
+   [
+    7.78,
+    8.38,
+    " \u0baa\u0ba3\u0bcd\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0b99\u0bcd\u0b95\u0ba9\u0bcd\u0ba9\u0bbe,",
+    0.82
+   ],
+   [
+    8.48,
+    9.26,
+    " bail\u0bb2\u0bcd",
+    0.38
+   ],
+   [
+    9.26,
+    9.74,
+    " \u0b95\u0bca\u0b9e\u0bcd\u0b9a\u0bae\u0bcd",
+    0.95
+   ],
+   [
+    9.74,
+    9.88,
+    " \u0b95\u0bca\u0b9e\u0bcd\u0b9a\u0bae\u0bbe",
+    0.97
+   ]
+  ]
+ },
+ {
+  "start": 9.88,
+  "end": 13.28,
+  "text": " \u0b93\u0b9f\u0bbf, \u0baa\u0bb3\u0bc8\u0b95\u0bbf\u0b95\u0bcd\u0b95\u0bcb\u0b99\u0bcd\u0b95. \u0b93\u0b9f\u0bc1\u0bb1 \u0b85\u0ba9\u0bcd\u0bb1\u0bbf\u0b95\u0bcd\u0b95\u0bc1, light\u0bbe \u0b9a\u0bbe\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1\u0b9f\u0bcd\u0b9f\u0bc1,",
+  "words": [
+   [
+    9.88,
+    10.2,
+    " \u0b93\u0b9f\u0bbf,",
+    0.86
+   ],
+   [
+    10.26,
+    11.08,
+    " \u0baa\u0bb3\u0bc8\u0b95\u0bbf\u0b95\u0bcd\u0b95\u0bcb\u0b99\u0bcd\u0b95.",
+    0.81
+   ],
+   [
+    11.14,
+    11.68,
+    " \u0b93\u0b9f\u0bc1\u0bb1",
+    0.88
+   ],
+   [
+    11.68,
+    12.14,
+    " \u0b85\u0ba9\u0bcd\u0bb1\u0bbf\u0b95\u0bcd\u0b95\u0bc1,",
+    0.81
+   ],
+   [
+    12.14,
+    12.62,
+    " light\u0bbe",
+    0.42
+   ],
+   [
+    12.62,
+    13.28,
+    " \u0b9a\u0bbe\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1\u0b9f\u0bcd\u0b9f\u0bc1,",
+    0.89
+   ]
+  ]
+ },
+ {
+  "start": 13.32,
+  "end": 13.98,
+  "text": " \u0ba4\u0ba3\u0bcd\u0ba3\u0bbf \u0b95\u0bc2\u0b9f\u0bcd\u0b9f\u0bc1,",
+  "words": [
+   [
+    13.32,
+    13.82,
+    " \u0ba4\u0ba3\u0bcd\u0ba3\u0bbf",
+    0.91
+   ],
+   [
+    13.82,
+    13.98,
+    " \u0b95\u0bc2\u0b9f\u0bcd\u0b9f\u0bc1,",
+    0.7
+   ]
+  ]
+ }
+]
